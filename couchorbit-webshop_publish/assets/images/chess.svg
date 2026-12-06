@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <rect width="240" height="160" fill="#2a2049"/>
+  <circle cx="120" cy="80" r="76" fill="#3e3063"/>
+
+  <!-- King -->
+  <g fill="#f6e8ff">
+    <!-- base -->
+    <path d="M92 118h56l-4-14H96z"/>
+    <!-- second bar from bottom: explicit trapezoid -->
+    <path d="M99.142857 102H140.857143L138 92H102z"/>
+    <!-- body -->
+    <path d="M106 92c0-10 4-17 7-23 2-4 3-8 3-12 0-4-1-7-3-11h14c-2 4-3 7-3 11 0 4 1 8 3 12 3 6 7 13 7 23z"/>
+    <!-- crown -->
+    <path d="M108 46h24l4 10h-32z"/>
+    <!-- cross -->
+    <rect x="117" y="28" width="6" height="18" rx="2"/>
+    <rect x="111" y="34" width="18" height="6" rx="2"/>
+  </g>
+
+  <!-- board hint grid -->
+  <g stroke="#9b87c8" stroke-width="1" opacity=".55">
+    <path d="M0 126v34 M0 126h240"/>
+    <path d="M30 126v34 M0 130h240"/>
+    <path d="M60 126v34 M0 134h240"/>
+    <path d="M90 126v34 M0 138h240"/>
+    <path d="M120 126v34 M0 142h240"/>
+    <path d="M150 126v34 M0 146h240"/>
+    <path d="M180 126v34 M0 150h240"/>
+    <path d="M210 126v34 M0 154h240"/>
+  </g>
+</svg>

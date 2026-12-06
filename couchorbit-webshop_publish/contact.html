@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt | Couchorbit Studios</title>
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer></script>
+</head>
+
+<body><a class="skip" href="#main">Zum Hauptinhalt</a>
+    <header class="site-header">
+        <div class="wrap nav"><a class="brand" href="index.html"><img src="assets/images/logo.svg" alt="" width="56"
+                    height="40"><span>Couchorbit Studios</span></a>
+            <nav aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="games.html">Spiele</a><a
+                    href="about.html">Über uns</a><a href="contact.html" aria-current="page">Kontakt</a></nav>
+        </div>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+        <h1>Kontakt</h1>
+        <p class="lead">Couchorbit Studios GmbH · Wien</p>
+        <form id="contact" class="panel narrow">
+            <h2>Kontaktformular (gemockt)</h2>
+            <p>Das Formular versendet keine Nachrichten.</p><label for="name">Name
+                (optional)</label><input id="name" name="name" autocomplete="name"><label for="email">E-Mail-Adresse
+                (Pflichtfeld)</label><input id="email" name="email" type="email" autocomplete="email" required><label
+                for="topic">Anliegen</label><select id="topic" name="topic">
+                <option>Allgemeine Anfrage</option>
+                <option>Technischer Support</option>
+                <option>Barrierefreiheit</option>
+                <option>Datenschutz</option>
+            </select><label for="message">Nachricht (Pflichtfeld)</label><textarea id="message" name="message" rows="5"
+                required></textarea>
+            <p><a href="privacy.html">Datenschutzerklärung</a></p><button class="btn primary" type="submit"
+                disabled>Versand simulieren</button>
+            <p id="contact-status" role="status"></p>
+        </form><noscript>
+            <p>Für die Simulation ist JavaScript erforderlich. Es werden keine Formulare versendet.</p>
+        </noscript>
+    </main>
+    <footer>
+        <div class="wrap">
+            <p class="brand">Couchorbit Studios GmbH · Wien</p>
+            <nav aria-label="Weitere Seiten"><a href="license.html">Lizenz</a><a href="privacy.html">Datenschutz</a><a
+                    href="accessibility.html">Barrierefreiheit</a><a href="credits.html">Mediennachweise</a><a
+                    href="imprint.html">Impressum</a><a href="cookies.html">Cookie-Einstellungen</a></nav>
+            <p class="muted">Studentisches Demonstrationsprojekt – keine echten Downloads, Käufe oder Nachrichten.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

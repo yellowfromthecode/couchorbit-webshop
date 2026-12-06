@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <rect width="240" height="160" fill="#2a2049"/>
+  <circle cx="120" cy="80" r="76" fill="#3e3063"/>
+  <rect x="45" y="20" width="150" height="130" rx="12" fill="#8171c8"/>
+  <!-- Legal game, gold starts: 7, 2, 2, 4, 4, 4, 4, 6, 4, 1, 3, 5, 2, 1, 3, 5, 5, 6, 5, 5, 1, 4, 6, 7, 6 -->
+  <g>
+    <circle cx="60" cy="35" r="8" fill="#322656"/>
+    <circle cx="80" cy="35" r="8" fill="#322656"/>
+    <circle cx="100" cy="35" r="8" fill="#322656"/>
+    <circle cx="120" cy="35" r="8" fill="#e6d9ff"/>
+    <circle cx="140" cy="35" r="8" fill="#322656"/>
+    <circle cx="160" cy="35" r="8" fill="#322656"/>
+    <circle cx="180" cy="35" r="8" fill="#322656"/>
+    <circle cx="60" cy="55" r="8" fill="#322656"/>
+    <circle cx="80" cy="55" r="8" fill="#322656"/>
+    <circle cx="100" cy="55" r="8" fill="#322656"/>
+    <circle cx="120" cy="55" r="8" fill="#ffd78b"/>
+    <circle cx="140" cy="55" r="8" fill="#e6d9ff"/>
+    <circle cx="160" cy="55" r="8" fill="#322656"/>
+    <circle cx="180" cy="55" r="8" fill="#322656"/>
+    <circle cx="60" cy="75" r="8" fill="#322656"/>
+    <circle cx="80" cy="75" r="8" fill="#322656"/>
+    <circle cx="100" cy="75" r="8" fill="#322656"/>
+    <circle cx="120" cy="75" r="8" fill="#ffd78b"/>
+    <circle cx="140" cy="75" r="8" fill="#ffd78b"/>
+    <circle cx="160" cy="75" r="8" fill="#ffd78b"/>
+    <circle cx="180" cy="75" r="8" fill="#322656"/>
+    <circle cx="60" cy="95" r="8" fill="#ffd78b"/>
+    <circle cx="80" cy="95" r="8" fill="#ffd78b"/>
+    <circle cx="100" cy="95" r="8" fill="#322656"/>
+    <circle cx="120" cy="95" r="8" fill="#e6d9ff"/>
+    <circle cx="140" cy="95" r="8" fill="#ffd78b"/>
+    <circle cx="160" cy="95" r="8" fill="#ffd78b"/>
+    <circle cx="180" cy="95" r="8" fill="#322656"/>
+    <circle cx="60" cy="115" r="8" fill="#e6d9ff"/>
+    <circle cx="80" cy="115" r="8" fill="#ffd78b"/>
+    <circle cx="100" cy="115" r="8" fill="#ffd78b"/>
+    <circle cx="120" cy="115" r="8" fill="#ffd78b"/>
+    <circle cx="140" cy="115" r="8" fill="#e6d9ff"/>
+    <circle cx="160" cy="115" r="8" fill="#e6d9ff"/>
+    <circle cx="180" cy="115" r="8" fill="#e6d9ff"/>
+    <circle cx="60" cy="135" r="8" fill="#e6d9ff"/>
+    <circle cx="80" cy="135" r="8" fill="#e6d9ff"/>
+    <circle cx="100" cy="135" r="8" fill="#ffd78b"/>
+    <circle cx="120" cy="135" r="8" fill="#e6d9ff"/>
+    <circle cx="140" cy="135" r="8" fill="#e6d9ff"/>
+    <circle cx="160" cy="135" r="8" fill="#e6d9ff"/>
+    <circle cx="180" cy="135" r="8" fill="#ffd78b"/>
+  </g>
+  <!-- Winning diagonal -->
+  <g fill="none" stroke="#fff4cc" stroke-width="2.5">
+    <circle cx="100" cy="135" r="9.5"/>
+    <circle cx="120" cy="115" r="9.5"/>
+    <circle cx="140" cy="95" r="9.5"/>
+    <circle cx="160" cy="75" r="9.5"/>
+  </g>
+</svg>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cookie-Einstellungen | Couchorbit Studios</title>
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer></script>
+    <style>
+        #consent-demo [hidden] { display: none !important; }
+        #consent-demo h2 { margin-top: 0; }
+        .consent-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+        .consent-custom { width: 100%; margin-top: .75rem; }
+        #custom-settings fieldset { border: 1px solid var(--line); border-radius: .7rem; margin: 1rem 0 0; padding: 1rem; min-width: 0; }
+        #custom-settings legend { padding: 0 .4rem; font-weight: 700; }
+        #custom-settings .muted { margin: 0 0 .75rem 2.25rem; }
+        #consent-status:empty { margin: 0; }
+        @media (max-width: 480px) { .consent-actions { grid-template-columns: 1fr; } }
+    </style>
+</head>
+
+<body><a class="skip" href="#main">Zum Hauptinhalt</a>
+    <header class="site-header">
+        <div class="wrap nav"><a class="brand" href="index.html"><img src="assets/images/logo.svg" alt="" width="56"
+                    height="40"><span>Couchorbit Studios</span></a>
+            <nav aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="games.html">Spiele</a><a
+                    href="about.html">Über uns</a><a href="contact.html">Kontakt</a></nav>
+        </div>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+        <h1>Cookie-Einstellungen</h1>
+        <div class="panel narrow" id="consent-demo">
+            <h2>Auswahl</h2>
+            <p>Dies ist eine technische Simulation. Der Webshop setzt keine eigenen Cookies,
+                aktiviert keine Analysedienste und speichert die Auswahl nicht dauerhaft.</p>
+            <p><a href="privacy.html">Zur Datenschutzerklärung</a></p>
+            <div id="consent-controls" hidden>
+                <div class="consent-actions">
+                    <button class="btn" type="button" id="reject-all">Alle ablehnen</button>
+                    <button class="btn" type="button" id="accept-all">Alle akzeptieren</button>
+                </div>
+                <button class="btn consent-custom" type="button" id="custom-toggle"
+                    aria-expanded="false" aria-controls="custom-settings">Individuelle Einstellungen</button>
+                <div id="custom-settings" hidden>
+                    <fieldset>
+                        <legend>Cookie-Kategorien (Simulation)</legend>
+                        <label class="check"><input type="checkbox" checked disabled> Notwendige Funktionen</label>
+                        <p class="muted">Grundfunktionen eines Webshops, beispielsweise die Verwaltung von Einstellungen.</p>
+                        <label class="check"><input type="checkbox" id="analytics-choice"> Analyse</label>
+                        <p class="muted">Simulierte Auswertung von Besucherzahlen und Seitennutzung.</p>
+                    </fieldset>
+                    <button class="btn primary consent-custom" type="button" id="save-choice">Auswahl übernehmen</button>
+                </div>
+            </div>
+            <p id="consent-status" role="status" aria-atomic="true"></p>
+            <button class="btn" type="button" id="change-choice" hidden>Einstellungen ändern</button>
+            <noscript><p>Für die Simulation ist JavaScript erforderlich. Es werden keine Cookies gesetzt.</p></noscript>
+        </div>
+    </main>
+    <footer>
+        <div class="wrap">
+            <p class="brand">Couchorbit Studios GmbH · Wien</p>
+            <nav aria-label="Weitere Seiten"><a href="license.html">Lizenz</a><a href="privacy.html">Datenschutz</a><a
+                    href="accessibility.html">Barrierefreiheit</a><a href="credits.html">Mediennachweise</a><a
+                    href="imprint.html">Impressum</a><a href="cookies.html" aria-current="page">Cookie-Einstellungen</a></nav>
+            <p class="muted">Studentisches Demonstrationsprojekt – keine echten Downloads, Käufe oder Nachrichten.</p>
+        </div>
+    </footer>
+    <script>
+        (() => {
+            const controls = document.getElementById('consent-controls');
+            const toggle = document.getElementById('custom-toggle');
+            const settings = document.getElementById('custom-settings');
+            const analytics = document.getElementById('analytics-choice');
+            const status = document.getElementById('consent-status');
+            const change = document.getElementById('change-choice');
+
+            controls.hidden = false;
+
+            function showSettings(open) {
+                settings.hidden = !open;
+                toggle.setAttribute('aria-expanded', String(open));
+            }
+
+            function applyChoice(accepted) {
+                analytics.checked = accepted;
+                controls.hidden = true;
+                change.hidden = false;
+                change.focus();
+                status.textContent = accepted
+                    ? 'Analyse akzeptiert (Simulation). Es wurden keine Cookies gesetzt.'
+                    : 'Alle optionalen Kategorien abgelehnt (Simulation). Es wurden keine Cookies gesetzt.';
+            }
+
+            document.getElementById('reject-all').addEventListener('click', () => applyChoice(false));
+            document.getElementById('accept-all').addEventListener('click', () => applyChoice(true));
+            toggle.addEventListener('click', () => showSettings(settings.hidden));
+            document.getElementById('save-choice').addEventListener('click', () => applyChoice(analytics.checked));
+            change.addEventListener('click', () => {
+                controls.hidden = false;
+                showSettings(true);
+                toggle.focus();
+                change.hidden = true;
+                status.textContent = '';
+            });
+        })();
+    </script>
+</body>
+
+</html>
